@@ -32,8 +32,8 @@ export const Item = ({ children, ...props }: ItemProps) => {
 				id={"radio" + props.value}
 				className={clsx(
 					"peer relative mr-1 mt-1 size-4 shrink-0 rounded-full border border-app-line",
-					"radix-state-checked:bg-accent",
-					"radix-state-unchecked:bg-app-input",
+					"data-[state=checked]:bg-accent",
+					"data-[state=unchecked]:bg-app-input",
 					"focus:outline-none focus:ring-0 focus:ring-offset-0 focus-visible:ring focus-visible:ring-accent focus-visible:ring-opacity-75 focus-visible:ring-offset-2",
 				)}
 				{...props}

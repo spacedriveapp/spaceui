@@ -44,7 +44,7 @@ export const RadixCheckbox = ({
 }: RadixCheckboxProps) => (
 	<div className={clsx("flex items-center", className)}>
 		<CheckboxPrimitive.Root
-			className="flex size-[15px] shrink-0 items-center justify-center rounded-[4px] border border-gray-300/10 bg-app-selected radix-state-checked:bg-accent"
+			className="flex size-[15px] shrink-0 items-center justify-center rounded-[4px] border border-gray-300/10 bg-app-selected data-[state=checked]:bg-accent"
 			id={props.name}
 			{...props}
 		>

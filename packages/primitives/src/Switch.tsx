@@ -14,7 +14,7 @@ const switchStyles = cva(
 	[
 		"relative inline-flex shrink-0 transition",
 		"items-center rounded-full p-1",
-		"bg-app-line focus:outline-none focus:ring-1 focus:ring-accent focus:ring-offset-2 focus:ring-offset-app-selected radix-state-checked:bg-accent",
+		"bg-app-line focus:outline-none focus:ring-1 focus:ring-accent focus:ring-offset-2 focus:ring-offset-app-selected data-[state=checked]:bg-accent data-[state=unchecked]:bg-app-line",
 	],
 	{
 		variants: {
@@ -39,9 +39,9 @@ const thumbStyles = cva(
 	{
 		variants: {
 			size: {
-				sm: "size-[12px] radix-state-checked:translate-x-[14px]",
-				md: "size-[19px] radix-state-checked:translate-x-[20px]",
-				lg: "size-6 radix-state-checked:translate-x-[23px]",
+				sm: "size-[12px] data-[state=checked]:translate-x-[14px] data-[state=unchecked]:translate-x-0",
+				md: "size-[19px] data-[state=checked]:translate-x-[20px] data-[state=unchecked]:translate-x-0",
+				lg: "size-6 data-[state=checked]:translate-x-[23px] data-[state=unchecked]:translate-x-0",
 			},
 		},
 		defaultVariants: {
